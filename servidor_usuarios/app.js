@@ -1,0 +1,13 @@
+//importar o modulo do express para usar suas funcionalidades
+const express = require("express");
+
+//criar uma instancia do express, que representa o aplicativo web
+const app = express();
+
+const PORT = 8081;
+
+app.listen(
+    PORT,()=>{
+        console.log(`Servidor de usuarios rodando na porta ${PORT}`);
+    }
+);
